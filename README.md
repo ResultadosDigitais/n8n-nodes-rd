@@ -117,3 +117,5 @@ Based on the community node publishing reference and n8n ecosystem guidelines, t
 ## License
 
 [MIT](./LICENSE)
+
+
